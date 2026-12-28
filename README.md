@@ -85,7 +85,5 @@ This project was created using Arduino IDE 2.3.11.
 This is an educational prototype and should not be used as a real home security system. The password is stored directly in the Arduino code and is not production-level secure.
 
 ## Default Password
-1234
-
 ```text
 1234
